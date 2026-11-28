@@ -20,6 +20,7 @@ and this project follows to [Calendar Versioning](https://calver.org/).
 
 - Swali 2025 10.1126/science.adr21 (added by @pswali)
 - Valverde 2026 10.1038/s41467-026-71603-9 (added by @msabrysarhan)
+- Ochoa 2026 10.1016/j.isci.2026.116371 (added by @helenhauck)
 
 #### Ancient Metagenome: Environmental
 
